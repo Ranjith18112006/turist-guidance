@@ -1,6 +1,7 @@
 # TourVista – Data Model (Tamil Nadu, 38 districts)
 
 Source: Tamil_Nadu_All_Places_Project.xlsx (669 rows) + PDFs (district GPS, photo links).
+This directory is the database source for the backend API. The API reads `tourvista.db` and uses the generated `catalog.json` for display metadata.
 
 ## ER
 districts 1──< district_places >──1 places 1──< place_photos

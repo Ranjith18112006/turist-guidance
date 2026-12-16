@@ -6,11 +6,13 @@ import DistrictCard from "@/components/DistrictCard";
 import { districts } from "@/data/districts";
 import { places } from "@/data/places";
 import { categories } from "@/data/categories";
+import { useAppData } from "@/data/useAppData";
 const heroImg = "/images/tourvista-tamil-nadu-collage.png";
 
 const FEATURED_DISTRICT_IDS = ["chennai", "madurai", "thanjavur", "kanyakumari", "nilgiris", "coimbatore"];
 
 const Index = () => {
+  const { districts, places } = useAppData();
   const featuredDistricts = FEATURED_DISTRICT_IDS.map((id) =>
     districts.find((district) => district.id === id),
   ).filter((district) => district != null);

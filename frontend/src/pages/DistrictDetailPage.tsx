@@ -6,14 +6,19 @@ import Footer from "@/components/Footer";
 import PlaceCard from "@/components/PlaceCard";
 import SearchBar from "@/components/SearchBar";
 import CategoryFilter from "@/components/CategoryFilter";
-import { getDistrictById, districts } from "@/data/districts";
-import { getPlacesByDistrict, type PlaceCategory } from "@/data/places";
+import { normalizeDistrictId } from "@/data/districts";
+import { type PlaceCategory } from "@/data/places";
 import { getDistrictImage } from "@/lib/districtImages";
+import { useAppData } from "@/data/useAppData";
 
 const DistrictDetailPage = () => {
   const { id } = useParams<{ id: string }>();
-  const district = getDistrictById(id || "");
-  const allPlaces = getPlacesByDistrict(id || "");
+  const { districts, places } = useAppData();
+  const districtId = normalizeDistrictId(id);
+  const district = districts.find((item) => item.id === districtId);
+  const allPlaces = places.filter(
+    (place) => place.districtId === districtId || place.relatedDistrictIds?.includes(districtId),
+  );
 
   const [search, setSearch] = useState("");
   const [category, setCategory] = useState<PlaceCategory | "all">("all");
@@ -46,7 +51,7 @@ const DistrictDetailPage = () => {
   const bannerImg = getDistrictImage(district.image);
 
   const nearbyDistrictObjects = district.nearbyDistricts
-    .map((nid) => districts.find((d) => d.id === nid))
+    .map((nid) => districts.find((d) => d.id === normalizeDistrictId(nid)))
     .filter(Boolean);
 
   return (

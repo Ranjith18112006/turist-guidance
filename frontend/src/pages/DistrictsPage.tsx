@@ -4,11 +4,12 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import DistrictCard from "@/components/DistrictCard";
 import SearchBar from "@/components/SearchBar";
-import { districts } from "@/data/districts";
+import { useAppData } from "@/data/useAppData";
 
 const regions = ["All", "North", "South", "Central", "West"] as const;
 
 const DistrictsPage = () => {
+  const { districts } = useAppData();
   const [search, setSearch] = useState("");
   const [regionFilter, setRegionFilter] = useState<string>("All");
 
@@ -22,7 +23,7 @@ const DistrictsPage = () => {
       const matchRegion = regionFilter === "All" || d.region === regionFilter;
       return matchSearch && matchRegion;
     });
-  }, [search, regionFilter]);
+  }, [districts, search, regionFilter]);
 
   return (
     <div className="min-h-screen bg-background">

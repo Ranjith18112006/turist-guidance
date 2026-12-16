@@ -1,7 +1,7 @@
 import { useMemo, useState } from "react";
 import { Link, useNavigate } from "react-router-dom";
 import { ArrowLeft, MapPinned, PlusCircle, ShieldCheck } from "lucide-react";
-import { places } from "@/data/places";
+import { useAppData } from "@/data/useAppData";
 
 const categoryOptions = [
   "Temple",
@@ -82,6 +82,7 @@ const getLivePlaces = () => {
 const buildLocalPlaceId = () => `local-${Date.now()}-${Math.random().toString(16).slice(2, 8)}`;
 
 const ContributePage = () => {
+  const { places } = useAppData();
   const navigate = useNavigate();
   const [submissionType, setSubmissionType] = useState("new");
   const [selectedPlaceId, setSelectedPlaceId] = useState("");
@@ -102,7 +103,7 @@ const ContributePage = () => {
     return [...places, ...livePlaces].filter((place, index, arr) => {
       return arr.findIndex((item) => item.id === place.id) === index;
     });
-  }, []);
+  }, [places]);
 
   const handleChange = (key: string, value: string) => {
     setForm((current) => ({ ...current, [key]: value }));

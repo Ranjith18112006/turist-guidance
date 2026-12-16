@@ -3,7 +3,7 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import { Map, Search, BedDouble, CarFront, Bus, CreditCard, ChevronRight, IndianRupee } from "lucide-react";
 import { PieChart, Pie, Cell, ResponsiveContainer, Tooltip as RechartsTooltip } from "recharts";
-import { districts } from "@/data/districts";
+import { useAppData } from "@/data/useAppData";
 import { Link } from "react-router-dom";
 
 const COLORS = ['#0ea5e9', '#8b5cf6', '#f59e0b', '#10b981'];
@@ -21,6 +21,7 @@ type TripPlan = {
 };
 
 const PlanTripDashboard = () => {
+    const { districts } = useAppData();
     const [budget, setBudget] = useState({
         stay: 5000,
         travel: 3000,
@@ -54,7 +55,7 @@ const PlanTripDashboard = () => {
             d.region.toLowerCase().includes(query) ||
             d.tamilName.toLowerCase().includes(query)
         ).slice(0, 5);
-    }, [searchDistrict]);
+    }, [searchDistrict, districts]);
 
     const handleBudgetChange = (category: keyof typeof budget, value: string) => {
         const num = parseInt(value, 10);
@@ -87,7 +88,7 @@ const PlanTripDashboard = () => {
         return districts
             .filter(d => matches.includes(d.id))
             .slice(0, 4);
-    }, [selectedDistrict, totalBudget]);
+    }, [selectedDistrict, totalBudget, districts]);
 
     const handleStartPlanning = () => {
         const destination = selectedDistrict ?? budgetSuggestedDistricts[0] ?? filteredDistricts[0] ?? districts[0];

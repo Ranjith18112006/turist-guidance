@@ -1,6 +1,6 @@
 import { MapPin } from "lucide-react";
 import { useState } from "react";
-import { districts } from "@/data/districts";
+import { useAppData } from "@/data/useAppData";
 import { Link } from "react-router-dom";
 
 // Approximate relative coordinates for some major districts (0-100% scale)
@@ -31,6 +31,7 @@ interface InteractiveMapProps {
 
 const InteractiveMap = ({ onDistrictSelect, selectedDistrict }: InteractiveMapProps) => {
     const [hoveredDistrict, setHoveredDistrict] = useState<string | null>(null);
+    const { districts } = useAppData();
 
     // Map silhouette background (using a stylized vector placeholder that resembles a map)
     return (

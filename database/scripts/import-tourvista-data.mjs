@@ -4,9 +4,9 @@ import { fileURLToPath } from "node:url";
 import { DISTRICT_META, canonicalSlug } from "./district-meta.mjs";
 import { findEnrichment } from "./place-enrichment.mjs";
 
-const projectRoot = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
-const dataDir = path.join(projectRoot, "data", "files");
-const outputFile = path.join(projectRoot, "src", "data", "generatedTourVista.ts");
+const projectRoot = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..", "..");
+const dataDir = path.join(projectRoot, "database", "files");
+const catalogFile = path.join(projectRoot, "database", "catalog.json");
 
 const TN_LAT_MIN = 8;
 const TN_LAT_MAX = 13.6;
@@ -343,102 +343,14 @@ const placeRecords = placeRows.map((row) => {
   };
 });
 
-const generated = `// This file is auto-generated from data/files/*.csv.
-// Do not edit by hand. Re-run: npm run import:data
-
-export type PlaceCategory =
-  | "attraction"
-  | "hotel"
-  | "restaurant"
-  | "hospital"
-  | "petrol_bunk"
-  | "temple"
-  | "college"
-  | "marriage_hall";
-
-export interface District {
-  id: string;
-  name: string;
-  tamilName: string;
-  description: string;
-  image: string;
-  imageUrl?: string;
-  placesCount: number;
-  highlights: string[];
-  region: "North" | "South" | "East" | "West" | "Central";
-  area: string;
-  population: string;
-  famousFoods: string[];
-  bestSeason: string;
-  languages: string[];
-  nearbyDistricts: string[];
-  slug?: string;
-  latitude?: number;
-  longitude?: number;
-  centroidSource?: string;
-  coordinates?: { latitude: number; longitude: number };
-}
-
-export interface Place {
-  id: string;
-  name: string;
-  districtId: string;
-  relatedDistrictIds?: string[];
-  category: PlaceCategory;
-  description: string;
-  rating: number;
-  reviewsCount: number;
-  address: string;
-  timings?: string;
-  entryFee?: string;
-  tags: string[];
-  latitude?: number;
-  longitude?: number;
-  coordQuality?: string;
-  coordinates?: { latitude: number; longitude: number };
-  photos?: string[];
-  image?: string;
-}
-
-export const districts: District[] = ${JSON.stringify(districtRecords, null, 2)};
-
-export const places: Place[] = ${JSON.stringify(placeRecords, null, 2)};
-
-export const getDistrictById = (id: string): District | undefined => {
-  const canonical = {
-    kancheepuram: "kanchipuram",
-    tirupathur: "tirupattur",
-    tiruvarur: "thiruvarur",
-  }[id] ?? id;
-  return districts.find((d) => d.id === canonical || d.id === id);
-};
-
-export const getPlacesByDistrict = (districtId: string) => {
-  const canonical = getDistrictById(districtId)?.id ?? districtId;
-  return places.filter(
-    (p) => p.districtId === canonical || p.relatedDistrictIds?.includes(canonical),
-  );
-};
-
-export const getPlaceById = (id: string) => places.find((p) => p.id === id);
-
-export const getPlacesByCategory = (category: PlaceCategory) => places.filter((p) => p.category === category);
-
-export const searchPlaces = (query: string) => {
-  const q = query.toLowerCase();
-  return places.filter(
-    (p) =>
-      p.name.toLowerCase().includes(q) ||
-      p.description.toLowerCase().includes(q) ||
-      p.tags.some((tag) => tag.toLowerCase().includes(q)),
-  );
-};
-`;
-
-fs.writeFileSync(outputFile, generated, "utf8");
+fs.writeFileSync(
+  catalogFile,
+  JSON.stringify({ districts: districtRecords, places: placeRecords }, null, 2),
+  "utf8",
+);
 
 const withCoords = placeRecords.filter((p) => p.latitude !== undefined).length;
 const withImages = placeRecords.filter((p) => p.image).length;
 console.log(
-  `Generated ${outputFile} with ${districtRecords.length} districts and ${placeRecords.length} places (${withCoords} with coordinates, ${withImages} with images).`,
+  `Generated ${catalogFile} with ${districtRecords.length} districts and ${placeRecords.length} places (${withCoords} with coordinates, ${withImages} with images).`,
 );

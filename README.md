@@ -1,73 +1,68 @@
-# Welcome to your Lovable project
+# TourVista
 
-## Project info
+The project is split into independently runnable parts:
 
-**URL**: https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID
+- `frontend/` — React, Vite, and TypeScript user interface
+- `backend/` — Node.js read-only API backed by SQLite
+- `database/` — SQLite database, schema, CSV source files, and import scripts
 
-## How can I edit this code?
+The API uses Node's built-in SQLite support and does not require API keys or other secrets.
 
-There are several ways of editing your application.
+## Local development
 
-**Use Lovable**
-
-Simply visit the [Lovable Project](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and start prompting.
-
-Changes made via Lovable will be committed automatically to this repo.
-
-**Use your preferred IDE**
-
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
-
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
-
-Follow these steps:
+Use Node.js 24 or newer.
 
 ```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
+npm install
+npm run dev:backend
+```
 
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
+In another terminal:
 
-# Step 3: Install the necessary dependencies.
-npm i
-
-# Step 4: Start the development server with auto-reloading and an instant preview.
+```sh
 npm run dev
 ```
 
-**Edit a file directly in GitHub**
+The frontend runs on Vite's configured port (`8080`), and the backend listens on port `3001` by default. The frontend defaults to `http://localhost:3001`; to change it, copy `frontend/.env.example` to `frontend/.env.local` and set `VITE_API_BASE_URL`.
 
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
+## Independent deployments
 
-**Use GitHub Codespaces**
+### Frontend
 
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
+Build and publish the static files in `frontend/dist`:
 
-## What technologies are used for this project?
+```sh
+npm install
+npm run build
+```
 
-This project is built with:
+Set `VITE_API_BASE_URL` in the frontend hosting provider to the public backend URL, then rebuild/redeploy the frontend. This is a public URL, not an API key.
 
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
+### Backend
 
-## How can I deploy this project?
+Deploy from the repository root so the `database/` directory is included. Set the start command to:
 
-Simply open [Lovable](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and click on Share -> Publish.
+```sh
+npm run start --workspace backend
+```
 
-## Can I connect a custom domain to my Lovable project?
+The service uses the hosting provider's `PORT` automatically, or `3001` locally. `DATABASE_PATH` is optional; the default points to `database/files/tourvista.db`. No API key, token, or credentials are required. The API is read-only and allows cross-origin requests for the public catalog.
 
-Yes, you can!
+For local backend overrides, copy `backend/.env.example` to `backend/.env`. Deployment providers should set optional environment variables in their service settings.
 
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
+Available endpoints:
 
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/features/custom-domain#custom-domain)
+- `GET /api/health`
+- `GET /api/districts`
+- `GET /api/places`
+- `GET /api/places/:id`
+
+## Checks
+
+```sh
+npm run build
+npm test
+npm run lint
+```
+
+Regenerate the frontend catalog from the CSV source files with `npm run import:data`.

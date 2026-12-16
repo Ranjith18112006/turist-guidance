@@ -3,13 +3,14 @@ import { ArrowLeft, Star, Clock, MapPin, IndianRupee, Navigation, Car } from "lu
 import { useEffect, useState } from "react";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
-import { getPlaceById, categoryLabels, categoryIcons } from "@/data/places";
-import { getDistrictById } from "@/data/districts";
+import { categoryLabels, categoryIcons } from "@/data/places";
+import { useAppData } from "@/data/useAppData";
 
 const PlaceDetailPage = () => {
   const { id } = useParams<{ id: string }>();
-  const place = getPlaceById(id || "");
-  const district = place ? getDistrictById(place.districtId) : null;
+  const { districts, places } = useAppData();
+  const place = places.find((item) => item.id === (id || ""));
+  const district = place ? districts.find((item) => item.id === place.districtId) : null;
 
   const [userLocation, setUserLocation] = useState<{ lat: number; lng: number } | null>(null);
   const [locationError, setLocationError] = useState<string>("");
