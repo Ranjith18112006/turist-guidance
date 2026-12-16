@@ -1,0 +1,631 @@
+place_id,category,name,details,primary_district_id,latitude,longitude,coord_quality
+1,tourist_place,Bhavani Kuduthurai / Sangameswarar Temple,"Confluence of Cauvery, Bhavani and Amutha rivers; about 15 km from Erode",8,11.2086,77.6833,approx_unverified
+2,tourist_place,Kodumudi,"Rare temple where Brahma, Vishnu and Shiva are worshipped together; about 30-40 km",8,11.0761,77.8875,approx_unverified
+3,tourist_place,Chennimalai Murugan Temple,Ancient hill temple of Lord Murugan with famous sculptures; about 30 km,8,11.1636,77.6108,approx_unverified
+4,tourist_place,Thindal Murugan Temple,Hill temple with six-tier gopuram; about 5-6 km from Erode,8,11.3611,77.6989,approx_unverified
+5,tourist_place,Kodiveri Dam,Scenic dam on Bhavani River; about 65 km; good for family outing,8,11.4833,77.5167,approx_unverified
+6,tourist_place,Vellode Birds Sanctuary,"Migratory birds including pelicans, storks and ducks; about 15 km",8,11.2167,77.6833,approx_unverified
+7,tourist_place,Bhavanisagar Dam,One of the largest earthen dams; boating and scenic views,8,11.2086,77.6833,approx_unverified
+8,tourist_place,Bannari Amman Temple,Famous temple near Sathyamangalam forest; about 75 km,8,11.5167,77.0833,approx_unverified
+9,tourist_place,Erode Fort & Government Museum,Historical fort and museum in Erode city,8,13.0694,80.257,approx_unverified
+10,tourist_place,Periyar Memorial House / Science Centre,Periyar E.V. Ramasamy history and science exhibits,8,11.34,77.717,approx_unverified
+11,college,"Government College of Engineering, Erode",Premier government engineering college,8,,,missing
+12,college,Chikkaiah Naicker College,Arts and science college,8,,,missing
+13,college,Erode Arts and Science College,Arts and science college,8,,,missing
+14,college,Kongu Arts and Science College,Arts and science college,8,,,missing
+15,college,"Gobi Arts and Science College, Gobichettipalayam",Arts and science college,8,,,missing
+16,college,"P.K.R. Arts College for Women, Gobichettipalayam",Women’s arts and science college,8,,,missing
+17,hotel,Hotel J Marriott,Popular city hotel,8,,,missing
+18,hotel,Gokul Grande,Popular hotel,8,,,missing
+19,hotel,Hotel Adhikrishna,Popular hotel,8,,,missing
+20,hotel,Hotel Radha Prasad,Popular hotel,8,,,missing
+21,hotel,Hotel Ram Inn,Budget-friendly hotel,8,,,missing
+22,hotel,Westland Hotel,Popular hotel,8,,,missing
+23,hotel,"Hotel Turmeric, Thindal",Hotel on Perundurai Road / Thindal area,8,11.3611,77.6989,approx_unverified
+24,hotel,Shree Residency,Popular hotel,8,,,missing
+25,hotel,Hotel Atrium,Well-rated hotel,8,,,missing
+26,hotel,Hotel PRM Aruna Archadia,Popular hotel,8,,,missing
+27,marriage_hall,"Muthu Mahal, Perundurai",Marriage hall in Perundurai,8,,,missing
+28,marriage_hall,Regency Hall,Marriage hall,8,,,missing
+29,marriage_hall,Shakthi Duraisamy Thirumana Mandapam,Marriage hall in Erode,8,,,missing
+30,marriage_hall,Swarna Mahal,Marriage hall,8,,,missing
+31,marriage_hall,Karthikeya Kalyana Thirumana Mandapam,Marriage hall in Erode,8,,,missing
+32,marriage_hall,"Jothi Mahal, Arachalur",Marriage hall in Arachalur,8,,,missing
+33,marriage_hall,"Vijaya Lakshmi Kalyana Mandapam, Bhavani",Marriage hall in Bhavani,8,11.2086,77.6833,approx_unverified
+34,marriage_hall,"KVP Marriage Hall, Bhavani",Marriage hall in Bhavani,8,11.2086,77.6833,approx_unverified
+35,marriage_hall,"Sri Valli Kalyana Mandapam, Bhavani",Marriage hall in Bhavani,8,11.2086,77.6833,approx_unverified
+36,marriage_hall,Venkateswara Thirumana Mandapam,Marriage hall,8,,,missing
+37,marriage_hall,"Golden Mahal, Moolapalayam",Marriage hall,8,,,missing
+38,marriage_hall,"SPS Mahal, Moolapalayam",Marriage hall,8,,,missing
+39,marriage_hall,"Saraswathi Mahal, Moolapalayam",Marriage hall,8,,,missing
+40,tourist_place,Marudamalai Murugan Temple,Famous hill temple; about 12 km from city,4,11.0333,76.8583,approx_unverified
+41,tourist_place,Adiyogi Shiva Statue / Isha Yoga Center,112-ft steel Shiva bust; about 30 km,4,11.0726,76.74,approx_unverified
+42,tourist_place,Perur Pateeswarar Temple,Ancient Shiva temple; about 7 km,4,10.9486,76.9236,approx_unverified
+43,tourist_place,Velliangiri Hills / Temple,Pilgrimage and trekking destination; about 40 km,4,10.9925,76.7403,approx_unverified
+44,tourist_place,Valparai Hill Station,Tea plantations and scenic hills; about 100 km via Pollachi,4,10.327,76.9556,approx_unverified
+45,tourist_place,Aliyar Dam,"Reservoir, park and Western Ghats views near Pollachi",4,10.5333,76.95,approx_unverified
+46,tourist_place,Monkey Falls,Waterfall near Aliyar,4,10.5333,76.95,approx_unverified
+47,tourist_place,Kovai Kutralam,Waterfall in Siruvani hills; about 32 km,4,10.9667,76.7833,approx_unverified
+48,tourist_place,Siruvani Dam & Waterfalls,Scenic dam known for sweet water; about 35-40 km,4,10.9667,76.6833,approx_unverified
+49,tourist_place,Cholayar Dam,Dam and viewpoints near Valparai,4,10.2833,76.95,approx_unverified
+50,tourist_place,Parambikulam Dam,"Dam, forest and wildlife area near Pollachi",4,10.4,76.7833,approx_unverified
+51,tourist_place,Indira Gandhi Wildlife Sanctuary & National Park,"Wildlife, forests and trekking in Anaimalai hills",4,10.2833,76.85,approx_unverified
+52,tourist_place,Vaitheki Falls,Waterfall and forest spot at Narasipuram,4,11.0,76.75,approx_unverified
+53,tourist_place,Salim Ali Centre for Ornithology and Natural History,Bird research and nature centre at Anaikatti,4,11.1,76.75,approx_unverified
+54,college,PSG College of Arts and Science,Arts and science college,4,,,missing
+55,college,PSG College of Technology,Engineering college,4,,,missing
+56,college,Government College of Technology,Government engineering college,4,,,missing
+57,college,Kongunadu Arts and Science College,Arts and science college,4,,,missing
+58,college,Karunya Institute of Technology and Sciences,Private university,4,,,missing
+59,college,Amrita Vishwa Vidyapeetham,Private university,4,,,missing
+60,college,Sri Krishna Arts and Science College,Arts and science college,4,,,missing
+61,college,SNS College of Engineering,Engineering college,4,,,missing
+62,college,Avinashilingam Institute for Home Science and Higher Education for Women,Women’s university,4,,,missing
+63,hotel,Radisson Blu Coimbatore,Luxury hotel,4,,,missing
+64,hotel,Welcomhotel Coimbatore – Member ITC Hotel Group,Luxury hotel,4,,,missing
+65,hotel,The Residency Towers Coimbatore,Luxury hotel,4,,,missing
+66,hotel,Zone by The Park Coimbatore,Premium hotel,4,,,missing
+67,hotel,Zone Connect by The Park Coimbatore,Premium hotel,4,,,missing
+68,hotel,ibis Coimbatore City Centre,City-centre hotel,4,,,missing
+69,hotel,The Arcadia,4-star hotel,4,,,missing
+70,hotel,Jenney’s Residency Coimbatore,4-star hotel,4,,,missing
+71,hotel,Poppys Hotel,4-star hotel,4,,,missing
+72,hotel,"Ginger Coimbatore Airport, Avinashi Road",Budget-friendly hotel,4,,,missing
+73,hotel,Zibe Coimbatore by GRT Hotels,Mid-range hotel,4,,,missing
+74,hotel,Hotel CAG Pride,Popular budget hotel,4,,,missing
+75,hotel,Hotel Kiscol Grands,Popular budget hotel,4,,,missing
+76,hotel,M K Residency,Popular budget hotel,4,,,missing
+77,hotel,Hotel Gowtham,Popular hotel,4,,,missing
+78,marriage_hall,"Tharaga Mahal, Periyanaickenpalayam",Premium marriage hall,4,,,missing
+79,marriage_hall,"Shri Vasavi Mithra Mahal Grand Akshayam, Telungupalayam",Marriage hall,4,,,missing
+80,marriage_hall,"Grand Plaza JD Hall, Gopalapuram",Marriage hall,4,,,missing
+81,marriage_hall,"Rengaz Mahal, Kaniyur",Marriage hall,4,,,missing
+82,marriage_hall,"Grand Palace Hall, Annur",Marriage hall,4,,,missing
+83,marriage_hall,"Windsor Gardens, Siruvani River",Marriage hall,4,10.9667,76.6833,approx_unverified
+84,marriage_hall,"Mangal Akshatha Marriage Hall, Thudiyalur",Marriage hall,4,,,missing
+85,marriage_hall,"SS Grand AC Hall, Sundarapuram",Marriage hall,4,,,missing
+86,marriage_hall,"Sankaranarayana Mahal, Vadavalli",Marriage hall,4,,,missing
+87,marriage_hall,"GSN Thirumana Arangam Hall, Sulur",Marriage hall,4,,,missing
+88,marriage_hall,BMN Kalyana Mandapam,One of the oldest and popular marriage halls,4,,,missing
+89,marriage_hall,"Mani Mahal, Tatabad",Marriage hall,4,,,missing
+90,marriage_hall,Sri Sai Vivaha Mahal,Marriage hall,4,,,missing
+91,marriage_hall,Lindes Garden Marriage Hall,Marriage hall,4,,,missing
+92,marriage_hall,Senthur Mahal & DSP Mini Mahal,Marriage hall,4,,,missing
+93,marriage_hall,Sree Meenakshi Mahal,Marriage hall,4,,,missing
+94,marriage_hall,Vaibhav Mahal,Marriage hall,4,,,missing
+95,marriage_hall,Swarna Mahaal,Marriage hall,4,,,missing
+96,marriage_hall,Vignesh Mahal & Kudam AC Hall,Marriage hall,4,,,missing
+97,marriage_hall,Athulyam Convention Centre,Convention centre,4,,,missing
+98,marriage_hall,"AKA Kalyana Mandapam, Chinthamanipudur",Marriage hall,4,,,missing
+99,marriage_hall,"Sri Vijayalakshmi Kalyana Mandapam, Chinthamanipudur",Marriage hall,4,,,missing
+100,marriage_hall,"MR Kalyana Mandapam, Chinthamanipudur",Marriage hall,4,,,missing
+101,tourist_place,Silver Beach,Beach in Cuddalore,5,11.7167,79.7667,approx_unverified
+102,tourist_place,Pichavaram Mangrove Forest,Mangrove boating destination,5,11.4333,79.7833,approx_unverified
+103,tourist_place,"Nataraja Temple, Chidambaram",Famous Shiva temple,5,11.3992,79.6912,approx_unverified
+104,tourist_place,"Brihadeeswarar Temple, Gangaikonda Cholapuram",UNESCO Chola temple,5,11.2049,79.4359,approx_unverified
+105,tourist_place,Neyveli,Industrial town,5,11.5333,79.4833,approx_unverified
+106,tourist_place,Vadalur Vallalar Temple,Spiritual site,5,11.3833,79.55,approx_unverified
+107,college,"Annamalai University, Chidambaram",Major university,5,,,missing
+108,college,"Periyar Government Arts College, Cuddalore",Arts and science college,5,,,missing
+109,college,"St. Joseph’s College of Arts and Science, Cuddalore",Arts and science college,5,,,missing
+110,hotel,Hotel Saratha,Popular hotel,5,,,missing
+111,hotel,Hotel Grand Park,Popular hotel,5,,,missing
+112,hotel,Hotel Sadhabishegam,Popular hotel,5,,,missing
+113,hotel,Hotel Ritz,Popular hotel,5,,,missing
+114,marriage_hall,Sri Sakthi Mahal,Marriage hall,5,,,missing
+115,marriage_hall,Kalyana Sundaram Mahal,Marriage hall,5,,,missing
+116,marriage_hall,Arul Jyothi Mahal,Marriage hall,5,,,missing
+117,marriage_hall,Sri Balaji Mahal,Marriage hall,5,,,missing
+118,tourist_place,Hogenakkal Falls,Waterfall and coracle boating,6,12.1167,77.7742,approx_unverified
+119,tourist_place,Mettur Dam,Major dam and reservoir,6,11.7997,77.8025,approx_unverified
+120,tourist_place,Theerthamalai Temple,Hill temple,6,12.1167,77.95,approx_unverified
+121,tourist_place,Kottai Mariamman Temple,Popular temple,6,11.6643,78.1462,approx_unverified
+122,college,"Government Arts College, Dharmapuri",Arts and science college,6,,,missing
+123,college,"Periyar University, Salem",University,6,,,missing
+124,college,"Adhiyamaan College, Hosur",Engineering college,6,,,missing
+125,hotel,Hotel Saravana Bhavan,Popular hotel,6,,,missing
+126,hotel,Hotel KVR,Popular hotel,6,,,missing
+127,hotel,Hotel Nandhini,Popular hotel,6,,,missing
+128,hotel,Hotel Sri Sakthi,Popular hotel,6,,,missing
+129,marriage_hall,Sri Mariamman Mahal,Marriage hall,6,,,missing
+130,marriage_hall,Vetri Vinayagar Mahal,Marriage hall,6,,,missing
+131,marriage_hall,Sakthi Mahal,Marriage hall,6,,,missing
+132,marriage_hall,Kalyana Sundaram Mahal,Marriage hall,6,,,missing
+133,tourist_place,Kodaikanal,Popular hill station,7,10.2381,77.4892,approx_unverified
+134,tourist_place,Palani Murugan Temple,Famous pilgrimage centre,7,10.4433,77.5173,approx_unverified
+135,tourist_place,Thalaiyar Falls,One of the highest waterfalls,7,10.2833,77.5667,approx_unverified
+136,tourist_place,Dindigul Fort,Historic hill fort,7,10.3633,77.98,approx_unverified
+137,tourist_place,Sirumalai Hills,Hill station,7,10.2833,78.05,approx_unverified
+138,tourist_place,Kumbakkarai Falls,Waterfall near Kodaikanal foothills,7,10.1,77.5667,approx_unverified
+139,college,"Government Arts College, Dindigul",Arts and science college,7,,,missing
+140,college,PSNA College of Engineering and Technology,Engineering college,7,,,missing
+141,college,Kodaikanal Christian College,College,7,10.2381,77.4892,approx_unverified
+142,college,Sri Meenakshi Government College for Women,Women’s college,7,,,missing
+143,hotel,"Hotel Grand Palace, Dindigul",Popular hotel,7,,,missing
+144,hotel,Hotel RGR,Popular hotel,7,,,missing
+145,hotel,Hotel Sree Sakthi,Popular hotel,7,,,missing
+146,hotel,Kodaikanal International Hotel,Popular hotel,7,10.2381,77.4892,approx_unverified
+147,marriage_hall,"Sri Kalyana Mahal, Dindigul",Marriage hall,7,,,missing
+148,marriage_hall,"Sakthi Mahal, Palani",Marriage hall,7,10.4433,77.5173,approx_unverified
+149,marriage_hall,Vetri Vinayagar Mahal,Marriage hall,7,,,missing
+150,marriage_hall,Arul Jyothi Mahal,Marriage hall,7,,,missing
+151,tourist_place,Kalvarayan Hills,Hills and tribal culture,9,11.9,78.75,approx_unverified
+152,tourist_place,Gomukhi Dam,Dam and scenic spot,9,11.7383,78.9571,approx_unverified
+153,tourist_place,Periyar Falls,Waterfall,9,11.7383,78.9571,approx_unverified
+154,tourist_place,"Sri Kailasanathar Temple, Sankarapuram",Ancient temple,9,11.7383,78.9571,approx_unverified
+155,tourist_place,Chinnasalem,Town and transport hub,9,11.7383,78.9571,approx_unverified
+156,college,"Government Arts College, Kallakurichi",Arts and science college,9,,,missing
+157,college,Kallakurichi Arts and Science College,Arts and science college,9,,,missing
+158,college,"Vidhyaa Vikas College, Tiruchengode",Nearby college,9,11.375,77.8944,approx_unverified
+159,hotel,Hotel Saravana,Popular hotel,9,,,missing
+160,hotel,Hotel KVR,Popular hotel,9,,,missing
+161,hotel,Hotel Annai,Popular hotel,9,,,missing
+162,marriage_hall,Sri Sakthi Mahal,Marriage hall,9,,,missing
+163,marriage_hall,Kalyana Sundaram Mahal,Marriage hall,9,,,missing
+164,marriage_hall,Vetri Vinayagar Mahal,Marriage hall,9,,,missing
+165,tourist_place,Kailasanathar Temple,Ancient Pallava temple,10,12.8342,79.7036,approx_unverified
+166,tourist_place,Ekambareswarar Temple,Major Shiva temple,10,12.8342,79.7036,approx_unverified
+167,tourist_place,Kanchipuram Silk Saree Weaving,Famous handloom industry,10,12.8342,79.7036,approx_unverified
+168,tourist_place,Vedanthangal Bird Sanctuary,Migratory bird sanctuary,10,12.5465,79.8546,approx_unverified
+169,tourist_place,Mahabalipuram,UNESCO heritage site,10,12.6208,80.1946,approx_unverified
+170,college,SRM Institute,Private university,10,,,missing
+171,college,"Pachaiyappa’s College, Kanchipuram",Arts and science college,10,12.8342,79.7036,approx_unverified
+172,hotel,Hotel Grand Park,Popular hotel,10,,,missing
+173,hotel,Hotel SSK Grand,Popular hotel,10,,,missing
+174,hotel,"Quality Inn GRT, Mahabalipuram",Mid-range hotel,10,12.6208,80.1946,approx_unverified
+175,marriage_hall,Sri Kanchi Mahal,Marriage hall,10,,,missing
+176,marriage_hall,Arul Jyothi Mahal,Marriage hall,10,,,missing
+177,marriage_hall,Sri Balaji Mahal,Marriage hall,10,,,missing
+178,marriage_hall,Sakthi Mahal,Marriage hall,10,,,missing
+179,tourist_place,Vivekananda Rock Memorial,Sea monument and pilgrimage site,11,8.078,77.541,approx_unverified
+180,tourist_place,Thiruvalluvar Statue,133-ft granite statue,11,8.0777,77.5497,approx_unverified
+181,tourist_place,Kanyakumari Beach,Southern tip of mainland India,11,8.0883,77.5385,approx_unverified
+182,tourist_place,Padmanabhapuram Palace,Historic wooden palace,11,8.0883,77.5385,approx_unverified
+183,tourist_place,Thirparappu Falls,Waterfall,11,8.0883,77.5385,approx_unverified
+184,tourist_place,Vattakottai Fort,Seaside fort,11,8.0883,77.5385,approx_unverified
+185,college,"Government Arts College, Nagercoil",Arts and science college,11,,,missing
+186,college,"Scott Christian College, Nagercoil",Arts and science college,11,,,missing
+187,college,Noorul Islam University,Private university,11,,,missing
+188,college,"Holy Cross College, Nagercoil",Women’s college,11,,,missing
+189,hotel,Hotel Seaview,Popular hotel,11,,,missing
+190,hotel,Hotel Sun Park,Popular hotel,11,,,missing
+191,hotel,Hotel Samudra,Popular hotel,11,,,missing
+192,hotel,Hotel Singaar International,Popular hotel,11,,,missing
+193,marriage_hall,Vivekananda Mahal,Marriage hall,11,8.078,77.541,approx_unverified
+194,marriage_hall,Sri Kumari Mahal,Marriage hall,11,,,missing
+195,marriage_hall,Kanyakumari Kalyana Mahal,Marriage hall,11,8.0883,77.5385,approx_unverified
+196,marriage_hall,Sun Park Mahal,Marriage hall,11,,,missing
+197,tourist_place,Pasupathieswarar Temple,Ancient Shiva temple,12,10.9601,78.0766,approx_unverified
+198,tourist_place,Kalyana Venkattaramasami Temple,Popular temple,12,10.9601,78.0766,approx_unverified
+199,tourist_place,Mayanur Dam,Dam and scenic spot,12,10.95,78.25,approx_unverified
+200,tourist_place,Vangal,Temple town,12,10.95,78.15,approx_unverified
+201,tourist_place,Karur Handloom Industry,Famous textile hub,12,10.9601,78.0766,approx_unverified
+202,college,"Government Arts College, Karur",Arts and science college,12,,,missing
+203,college,Kongunadu College of Engineering and Technology,Engineering college,12,,,missing
+204,college,Chettinad College of Engineering and Technology,Engineering college,12,,,missing
+205,hotel,Hotel Saratha,Popular hotel,12,,,missing
+206,hotel,Hotel KVR,Popular hotel,12,,,missing
+207,hotel,Hotel Grand Park,Popular hotel,12,,,missing
+208,marriage_hall,Sri Kalyana Mahal,Marriage hall,12,,,missing
+209,marriage_hall,Sakthi Mahal,Marriage hall,12,,,missing
+210,marriage_hall,Vetri Vinayagar Mahal,Marriage hall,12,,,missing
+211,tourist_place,Krishnagiri Dam,Dam and park,13,12.5167,78.2167,approx_unverified
+212,tourist_place,Rayakottai Fort,Historic fort,13,12.5833,78.0333,approx_unverified
+213,tourist_place,Shoolagiri,Hill area,13,12.6833,78.1,approx_unverified
+214,tourist_place,Denkanikottai,Scenic town,13,12.4667,77.7833,approx_unverified
+215,college,"Government Arts College, Krishnagiri",Arts and science college,13,,,missing
+216,college,"Government Engineering College, Krishnagiri",Engineering college,13,,,missing
+217,college,Sri Krishna College of Engineering,Engineering college,13,,,missing
+218,hotel,Hotel Saravana,Popular hotel,13,,,missing
+219,hotel,Hotel KVR,Popular hotel,13,,,missing
+220,hotel,Hotel Nandhini,Popular hotel,13,,,missing
+221,marriage_hall,Sri Mariamman Mahal,Marriage hall,13,,,missing
+222,marriage_hall,Sakthi Mahal,Marriage hall,13,,,missing
+223,marriage_hall,Vetri Vinayagar Mahal,Marriage hall,13,,,missing
+224,tourist_place,Meenakshi Amman Temple,Major historic temple,14,9.9252,78.1198,approx_unverified
+225,tourist_place,Thirumalai Nayakar Mahal,Historic palace,14,9.9252,78.1198,approx_unverified
+226,tourist_place,Alagar Temple,Famous Vishnu temple,14,9.9252,78.1198,approx_unverified
+227,tourist_place,Gandhi Memorial Museum,Museum on Gandhi,14,9.9252,78.1198,approx_unverified
+228,tourist_place,Vaigai Dam,Dam and picnic spot,14,9.545,77.61,approx_unverified
+229,college,Madurai Kamaraj University,Major university,14,,,missing
+230,college,American College,Arts and science college,14,,,missing
+231,college,Thiagarajar College,Arts and science college,14,,,missing
+232,college,Lady Doak College,Women’s college,14,,,missing
+233,college,Fatima College,Women’s college,14,,,missing
+234,college,Anna University Regional Campus,Engineering campus,14,13.011,80.235,approx_unverified
+235,hotel,Heritage Madurai,Heritage hotel,14,,,missing
+236,hotel,Taj Gateway,Premium hotel,14,,,missing
+237,hotel,The Gateway Hotel Pasumalai,Premium hotel,14,,,missing
+238,hotel,Hotel Grand Palace,Popular hotel,14,,,missing
+239,hotel,GRT Regency,Popular hotel,14,,,missing
+240,marriage_hall,Thirumalai Nayakar Mahal,Historic venue,14,,,missing
+241,marriage_hall,Tamukkam Grounds,Event ground,14,,,missing
+242,marriage_hall,Sri Meenakshi Mahal,Marriage hall,14,,,missing
+243,marriage_hall,Sakthi Mahal,Marriage hall,14,,,missing
+244,marriage_hall,Arul Jyothi Mahal,Marriage hall,14,,,missing
+245,tourist_place,Mayuranathaswami Temple,Major temple,15,11.1,79.6667,approx_unverified
+246,tourist_place,Tharangambadi Danish Fort,Colonial-era fort,15,11.0167,79.85,approx_unverified
+247,tourist_place,Poompuhar,Ancient port town,15,11.1333,79.8667,approx_unverified
+248,tourist_place,Pichavaram,Mangrove forest,15,11.4333,79.7833,approx_unverified
+249,tourist_place,Vaitheeswaran Koil,Famous temple,15,11.1833,79.75,approx_unverified
+250,college,"Government Arts College, Mayiladuthurai",Arts and science college,15,,,missing
+251,college,"A.V.C. College, Mayiladuthurai",Arts and science college,15,,,missing
+252,college,Dharmapuram Adheenam College,College,15,,,missing
+253,hotel,Hotel Saratha,Popular hotel,15,,,missing
+254,hotel,Hotel Grand Park,Popular hotel,15,,,missing
+255,hotel,Hotel Sadhabishegam,Popular hotel,15,,,missing
+256,marriage_hall,Sri Kalyana Mahal,Marriage hall,15,,,missing
+257,marriage_hall,Sakthi Mahal,Marriage hall,15,,,missing
+258,marriage_hall,Vetri Vinayagar Mahal,Marriage hall,15,,,missing
+259,tourist_place,Velankanni Church,Major Christian pilgrimage site,16,10.6814,79.85,approx_unverified
+260,tourist_place,Nagore Dargah,Important Muslim pilgrimage site,16,10.8333,79.8333,approx_unverified
+261,tourist_place,Kodikkarai Point Calimere,Wildlife sanctuary and beach,16,10.3,79.8667,approx_unverified
+262,tourist_place,Tharangambadi Fort,Colonial-era fort,16,11.0167,79.85,approx_unverified
+263,tourist_place,Karaikal,Coastal town,16,10.9167,79.8333,approx_unverified
+264,college,"Government Arts College, Nagapattinam",Arts and science college,16,,,missing
+265,college,Periyar Government Arts College,Arts and science college,16,,,missing
+266,hotel,Hotel Saratha,Popular hotel,16,,,missing
+267,hotel,Hotel Grand Park,Popular hotel,16,,,missing
+268,hotel,Hotel Sadhabishegam,Popular hotel,16,,,missing
+269,marriage_hall,Sri Velankanni Mahal,Marriage hall,16,10.6814,79.85,approx_unverified
+270,marriage_hall,Sakthi Mahal,Marriage hall,16,,,missing
+271,marriage_hall,Kalyana Sundaram Mahal,Marriage hall,16,,,missing
+272,tourist_place,Namagiri Lakshmi Narasimha Temple,Famous hill temple,17,11.2189,78.1675,approx_unverified
+273,tourist_place,Namakkal Fort,Hill fort,17,11.22,78.17,approx_unverified
+274,tourist_place,Kolli Hills,Hill station and waterfalls,17,11.3333,78.3333,approx_unverified
+275,tourist_place,Agaya Gangai Falls,Waterfall in Kolli Hills,17,11.2833,78.3333,approx_unverified
+276,tourist_place,Tiruchengode Ardhanareeswarar Temple,Hill temple,17,11.375,77.8944,approx_unverified
+277,college,"Government Arts College, Namakkal",Arts and science college,17,,,missing
+278,college,Paavai Engineering College,Engineering college,17,,,missing
+279,college,Vidhyaa Vikas College,College,17,,,missing
+280,college,K.S.R. College of Engineering,Engineering college,17,,,missing
+281,hotel,Hotel Saratha,Popular hotel,17,,,missing
+282,hotel,Hotel KVR,Popular hotel,17,,,missing
+283,hotel,Hotel Grand Park,Popular hotel,17,,,missing
+284,marriage_hall,Sri Namagiri Mahal,Marriage hall,17,11.2189,78.1675,approx_unverified
+285,marriage_hall,Sakthi Mahal,Marriage hall,17,,,missing
+286,marriage_hall,Vetri Vinayagar Mahal,Marriage hall,17,,,missing
+287,tourist_place,Ooty,Famous hill station,18,11.4102,76.695,approx_unverified
+288,tourist_place,Coonoor,Tea estate hill town,18,11.353,76.7958,approx_unverified
+289,tourist_place,Kotagiri,Quiet hill station,18,11.4218,76.8622,approx_unverified
+290,tourist_place,Doddabetta Peak,Highest peak in Nilgiris,18,11.4094,76.733,approx_unverified
+291,tourist_place,Botanical Garden,Famous garden in Ooty,18,11.4102,76.695,approx_unverified
+292,tourist_place,Pykara Falls,Waterfall,18,11.479,76.69,approx_unverified
+293,tourist_place,Mudumalai National Park,Tiger reserve and wildlife,18,11.562,76.594,approx_unverified
+294,college,"Government Arts College, Ooty",Arts and science college,18,11.4102,76.695,approx_unverified
+295,college,Nilgiri College of Arts and Science,College,18,,,missing
+296,college,"Government College of Engineering, Ooty",Engineering college,18,11.4102,76.695,approx_unverified
+297,hotel,"Taj Savoy, Ooty",Heritage hotel,18,11.4102,76.695,approx_unverified
+298,hotel,Club Mahindra Derby Green,Resort,18,,,missing
+299,hotel,Sterling Ooty,Resort,18,11.4102,76.695,approx_unverified
+300,hotel,Hotel Darshan,Popular hotel,18,,,missing
+301,marriage_hall,Sri Ooty Mahal,Marriage hall,18,11.4102,76.695,approx_unverified
+302,marriage_hall,Sakthi Mahal,Marriage hall,18,,,missing
+303,marriage_hall,Kalyana Sundaram Mahal,Marriage hall,18,,,missing
+304,tourist_place,Gangaikonda Cholapuram,UNESCO Chola temple heritage site,19,11.2049,79.4359,approx_unverified
+305,tourist_place,Sattanathar Temple,Ancient temple,19,11.2,79.4,approx_unverified
+306,tourist_place,Vettakudi Lake,Bird watching destination,19,11.15,79.35,approx_unverified
+307,tourist_place,Elakurichi Church,Popular church,19,11.1,79.3,approx_unverified
+308,tourist_place,Jayankondam,Historic town,19,11.2167,79.3667,approx_unverified
+309,college,"Government Arts College, Perambalur",Arts and science college,19,,,missing
+310,college,Dhanalakshmi Srinivasan College,College,19,,,missing
+311,college,Periyar E.V.R. College,College,19,,,missing
+312,hotel,Hotel Saratha,Popular hotel,19,,,missing
+313,hotel,Hotel Annai,Popular hotel,19,,,missing
+314,hotel,Hotel Sree Sakthi,Popular hotel,19,,,missing
+315,marriage_hall,Sri Kalyana Mahal,Marriage hall,19,,,missing
+316,marriage_hall,Sakthi Mahal,Marriage hall,19,,,missing
+317,marriage_hall,Vetri Vinayagar Mahal,Marriage hall,19,,,missing
+318,tourist_place,Sittannavasal Cave Paintings,Ancient Jain cave paintings,20,10.2333,78.7833,approx_unverified
+319,tourist_place,Thirumayam Fort,Historic fort,20,10.25,78.75,approx_unverified
+320,tourist_place,Kodumbalur,Ancient temple town,20,10.3,78.7,approx_unverified
+321,tourist_place,Kudumiyanmalai Temple,Rock-cut temple,20,10.2333,78.7833,approx_unverified
+322,college,"Government Arts College, Pudukkottai",Arts and science college,20,,,missing
+323,college,Pudukkottai Arts and Science College,College,20,,,missing
+324,hotel,Hotel Saratha,Popular hotel,20,,,missing
+325,hotel,Hotel Grand Park,Popular hotel,20,,,missing
+326,hotel,Hotel Sree Sakthi,Popular hotel,20,,,missing
+327,marriage_hall,Sri Kalyana Mahal,Marriage hall,20,,,missing
+328,marriage_hall,Sakthi Mahal,Marriage hall,20,,,missing
+329,marriage_hall,Vetri Vinayagar Mahal,Marriage hall,20,,,missing
+330,tourist_place,Rameswaram Temple,Major pilgrimage site,21,9.2876,79.3129,approx_unverified
+331,tourist_place,Dhanushkodi,Ghost town and beach,21,9.1524,79.436,approx_unverified
+332,tourist_place,Pamban Bridge,Iconic sea bridge,21,9.2811,79.2977,approx_unverified
+333,tourist_place,Ariyaman Beach,Beach destination,21,9.2833,79.3167,approx_unverified
+334,tourist_place,Devipattinam,Temple town,21,9.1333,78.95,approx_unverified
+335,college,"Government Arts College, Ramanathapuram",Arts and science college,21,,,missing
+336,college,Syed Hameedha Arts and Science College,College,21,,,missing
+337,college,Mohamed Sathak Engineering College,Engineering college,21,,,missing
+338,hotel,Hotel Saratha,Popular hotel,21,,,missing
+339,hotel,Hotel Grand Park,Popular hotel,21,,,missing
+340,hotel,Hotel Sree Sakthi,Popular hotel,21,,,missing
+341,marriage_hall,Sri Rameswaram Mahal,Marriage hall,21,9.2876,79.3129,approx_unverified
+342,marriage_hall,Sakthi Mahal,Marriage hall,21,,,missing
+343,marriage_hall,Kalyana Sundaram Mahal,Marriage hall,21,,,missing
+344,tourist_place,Jalakandeswarar Temple,Temple inside Vellore Fort,22,12.7134,79.15,approx_unverified
+345,tourist_place,Melsithamur,Jain heritage site,22,12.75,79.4167,approx_unverified
+346,tourist_place,Arcot,Historic town,22,12.9,79.3167,approx_unverified
+347,college,"Government Arts College, Ranipet",Arts and science college,22,,,missing
+348,college,Ranipet Engineering College,Engineering college,22,,,missing
+349,college,"C. Abdul Hakeem College, Melvisharam",College,22,,,missing
+350,hotel,Hotel Saratha,Popular hotel,22,,,missing
+351,hotel,Hotel Grand Park,Popular hotel,22,,,missing
+352,hotel,Hotel Sree Sakthi,Popular hotel,22,,,missing
+353,marriage_hall,Sri Kalyana Mahal,Marriage hall,22,,,missing
+354,marriage_hall,Sakthi Mahal,Marriage hall,22,,,missing
+355,marriage_hall,Vetri Vinayagar Mahal,Marriage hall,22,,,missing
+356,tourist_place,Yercaud,Coffee hill station,23,11.7748,78.2097,approx_unverified
+357,tourist_place,Sugavaneswarar Temple,Ancient temple,23,11.6643,78.1462,approx_unverified
+358,tourist_place,Salem Steel Plant,Industrial landmark,23,11.6833,78.15,approx_unverified
+359,college,Periyar University,Major university,23,,,missing
+360,college,"Government College of Engineering, Salem",Engineering college,23,,,missing
+361,college,Sona College of Technology,Engineering college,23,,,missing
+362,college,Vinayaka Missions University,Private university,23,,,missing
+363,college,Salem Arts College,Arts and science college,23,,,missing
+364,hotel,Radisson Salem,Premium hotel,23,,,missing
+365,hotel,Grand Palace Hotel,Popular hotel,23,,,missing
+366,hotel,Hotel CAG Pride,Popular hotel,23,,,missing
+367,hotel,Hotel Saravana Bhavan,Popular hotel,23,,,missing
+368,marriage_hall,Sri Mariamman Mahal,Marriage hall,23,,,missing
+369,marriage_hall,Sakthi Mahal,Marriage hall,23,,,missing
+370,marriage_hall,Vetri Vinayagar Mahal,Marriage hall,23,,,missing
+371,marriage_hall,Kalyana Sundaram Mahal,Marriage hall,23,,,missing
+372,tourist_place,Pillaiyarpatti Karpaga Vinayagar Temple,Rock-cut Ganesha temple,24,10.15,78.7833,approx_unverified
+373,tourist_place,Thirukoshtiyur,Temple town,24,9.85,78.4667,approx_unverified
+374,tourist_place,Karaikudi Chettinad Mansions,Heritage mansions,24,10.0667,78.7667,approx_unverified
+375,tourist_place,Devakottai,Chettinad heritage town,24,10.15,78.7,approx_unverified
+376,college,"Alagappa University, Karaikudi",Major university,24,10.0667,78.7667,approx_unverified
+377,college,Alagappa College of Engineering,Engineering college,24,,,missing
+378,college,"Government Arts College, Sivaganga",Arts and science college,24,,,missing
+379,hotel,Hotel Saratha,Popular hotel,24,,,missing
+380,hotel,Hotel Grand Park,Popular hotel,24,,,missing
+381,hotel,Hotel Sree Sakthi,Popular hotel,24,,,missing
+382,marriage_hall,Sri Chettinad Mahal,Marriage hall,24,,,missing
+383,marriage_hall,Sakthi Mahal,Marriage hall,24,,,missing
+384,marriage_hall,Kalyana Sundaram Mahal,Marriage hall,24,,,missing
+385,tourist_place,Courtallam Falls,Popular waterfall destination,25,8.9445,77.2775,approx_unverified
+386,tourist_place,Tenkasi Kasi Viswanathar Temple,Major temple,25,8.9596,77.3167,approx_unverified
+387,tourist_place,Sankarankovil,Temple town,25,8.9596,77.3167,approx_unverified
+388,tourist_place,Agasthiyar Falls,Waterfall,25,8.9596,77.3167,approx_unverified
+389,college,"Government Arts College, Tenkasi",Arts and science college,25,,,missing
+390,college,"Sri Paramakalyani College, Alwarkurichi",College,25,,,missing
+391,college,Sri Sivasubramaniya Nadar College,College,25,,,missing
+392,hotel,Hotel Saratha,Popular hotel,25,,,missing
+393,hotel,Hotel Grand Park,Popular hotel,25,,,missing
+394,hotel,Hotel Sree Sakthi,Popular hotel,25,,,missing
+395,marriage_hall,Sri Kasi Mahal,Marriage hall,25,,,missing
+396,marriage_hall,Sakthi Mahal,Marriage hall,25,,,missing
+397,marriage_hall,Kalyana Sundaram Mahal,Marriage hall,25,,,missing
+398,tourist_place,Brihadeeswara Temple,UNESCO Chola temple,26,10.7828,79.1318,approx_unverified
+399,tourist_place,Thanjavur Palace,Historic palace,26,10.787,79.133,approx_unverified
+400,tourist_place,Saraswathi Mahal Library,Historic library,26,10.787,79.133,approx_unverified
+401,tourist_place,Royal Museum,Art and artefacts museum,26,10.787,79.133,approx_unverified
+402,tourist_place,Sangeet Mahal,Music heritage site,26,10.787,79.1391,approx_unverified
+403,tourist_place,Thiruvaiyaru,Birthplace of Tyagaraja,26,10.8833,79.0167,approx_unverified
+404,college,Tamil University,Major university,26,10.7667,79.1333,approx_unverified
+405,college,Periyar Maniammai Institute,University,26,10.7667,79.1333,approx_unverified
+406,college,"Government Arts College, Thanjavur",Arts and science college,26,,,missing
+407,college,Kunthavai Naachiyaar Government Arts College,Women’s college,26,,,missing
+408,hotel,Hotel Sangam,Popular hotel,26,,,missing
+409,hotel,Hotel Gnanam,Popular hotel,26,,,missing
+410,hotel,Hotel Oriental Towers,Popular hotel,26,,,missing
+411,hotel,Ideal River View Resort,Resort,26,,,missing
+412,marriage_hall,Saraswathi Mahal,Historic venue,26,10.787,79.133,approx_unverified
+413,marriage_hall,Rajarajan Mahal,Marriage hall,26,,,missing
+414,marriage_hall,Sri Kalyana Mahal,Marriage hall,26,,,missing
+415,marriage_hall,Sakthi Mahal,Marriage hall,26,,,missing
+416,tourist_place,Meghamalai,Tea estate hills,27,9.7,77.25,approx_unverified
+417,tourist_place,Suruli Falls,Waterfall destination,27,9.85,77.5333,approx_unverified
+418,tourist_place,Kolukkumalai Tea Estate,High-altitude tea estate,27,10.0333,77.1667,approx_unverified
+419,tourist_place,Bodinayakanur,Cardamom town,27,10.0104,77.4768,approx_unverified
+420,college,"Government Arts College, Theni",Arts and science college,27,,,missing
+421,college,Theni Kammavar Sangam College of Technology,Engineering college,27,,,missing
+422,college,Nad Saraswathi College,College,27,,,missing
+423,hotel,Hotel Saratha,Popular hotel,27,,,missing
+424,hotel,Hotel Grand Park,Popular hotel,27,,,missing
+425,hotel,Hotel Sree Sakthi,Popular hotel,27,,,missing
+426,marriage_hall,Sri Megamalai Mahal,Marriage hall,27,,,missing
+427,marriage_hall,Sakthi Mahal,Marriage hall,27,,,missing
+428,marriage_hall,Kalyana Sundaram Mahal,Marriage hall,27,,,missing
+429,tourist_place,Thoothukudi Beach,Coastal beach,28,8.7642,78.1348,approx_unverified
+430,tourist_place,Kulasekarapatnam,Coastal town and fishing harbour,28,8.5,78.0,approx_unverified
+431,tourist_place,Korkai,Ancient port town,28,8.5,78.05,approx_unverified
+432,tourist_place,Kanyakumari,Tourist destination,28,8.0883,77.5385,approx_unverified
+433,tourist_place,Vallanadu Blackbuck Sanctuary,Wildlife sanctuary,28,8.9,77.95,approx_unverified
+434,college,"Government Arts College, Thoothukudi",Arts and science college,28,,,missing
+435,college,Kamaraj College,Arts and science college,28,,,missing
+436,college,V.O. Chidambaram College,Arts and science college,28,,,missing
+437,college,St. Mary’s College,Women’s college,28,,,missing
+438,hotel,Hotel Saratha,Popular hotel,28,,,missing
+439,hotel,Hotel Grand Park,Popular hotel,28,,,missing
+440,hotel,Hotel Sree Sakthi,Popular hotel,28,,,missing
+441,marriage_hall,Sri Pearl Mahal,Marriage hall,28,,,missing
+442,marriage_hall,Sakthi Mahal,Marriage hall,28,,,missing
+443,marriage_hall,Kalyana Sundaram Mahal,Marriage hall,28,,,missing
+444,tourist_place,"Sri Ranganathaswamy Temple, Srirangam",Major Vaishnavite temple,29,10.7905,78.7047,approx_unverified
+445,tourist_place,Rockfort Temple,Hill temple and city landmark,29,10.7905,78.7047,approx_unverified
+446,tourist_place,Jambukeswarar Temple,One of the Panchabhoota temples,29,10.7905,78.7047,approx_unverified
+447,tourist_place,Kallanai Dam,Ancient dam built by Karikala Chola,29,10.7905,78.7047,approx_unverified
+448,tourist_place,Vayalur Murugan Temple,Popular temple,29,10.7905,78.7047,approx_unverified
+449,tourist_place,Erumbeeswarar Temple,Ancient temple,29,10.7905,78.7047,approx_unverified
+450,college,Bharathidasan University,Major university,29,,,missing
+451,college,"National Institute of Technology, Tiruchirappalli",Premier engineering institute,29,,,missing
+452,college,Bishop Heber College,Arts and science college,29,,,missing
+453,college,St. Joseph’s College,Arts and science college,29,,,missing
+454,hotel,Hotel Sangam,Popular hotel,29,,,missing
+455,hotel,Hotel Grand Gardenia,Popular hotel,29,,,missing
+456,hotel,Hotel SRM,Popular hotel,29,,,missing
+457,hotel,Hers Hotel,Popular hotel,29,,,missing
+458,marriage_hall,Thirumalai Nayakar Mahal,Historic venue,29,,,missing
+459,marriage_hall,Sri Ranganatha Mahal,Marriage hall,29,,,missing
+460,marriage_hall,Sakthi Mahal,Marriage hall,29,,,missing
+461,marriage_hall,Kalyana Sundaram Mahal,Marriage hall,29,,,missing
+462,tourist_place,Nellaiappar Temple,Major Shiva temple,30,8.73,77.71,approx_unverified
+463,tourist_place,Kalakkad Mundanthurai Tiger Reserve,Tiger reserve,30,8.5,77.4,approx_unverified
+464,tourist_place,Manimuthar Falls,Waterfall,30,8.6833,77.4167,approx_unverified
+465,tourist_place,Karaiyar Dam,Dam and scenic spot,30,8.6833,77.35,approx_unverified
+466,tourist_place,Papanasam,Dam and temple,30,8.8833,77.2833,approx_unverified
+467,college,Manonmaniam Sundaranar University,Major university,30,,,missing
+468,college,"Government Engineering College, Tirunelveli",Engineering college,30,,,missing
+469,college,"St. Xavier’s College, Palayamkottai",Arts and science college,30,,,missing
+470,college,Sarah Tucker College,Women’s college,30,,,missing
+471,hotel,Hotel Saratha,Popular hotel,30,,,missing
+472,hotel,Hotel Grand Park,Popular hotel,30,,,missing
+473,hotel,Hotel Sree Sakthi,Popular hotel,30,,,missing
+474,marriage_hall,Sri Nellai Mahal,Marriage hall,30,,,missing
+475,marriage_hall,Sakthi Mahal,Marriage hall,30,,,missing
+476,marriage_hall,Kalyana Sundaram Mahal,Marriage hall,30,,,missing
+477,tourist_place,Amirthi Zoological Park,Zoo and nature spot,31,12.6667,79.25,approx_unverified
+478,tourist_place,Yelagiri Hills,Hill station,31,12.5833,78.6333,approx_unverified
+479,tourist_place,Jolarpet,Railway junction town,31,12.5667,78.5833,approx_unverified
+480,college,"Government Arts College, Tirupathur",Arts and science college,31,,,missing
+481,college,Tirupattur Engineering College,Engineering college,31,,,missing
+482,college,C. Abdul Hakeem College,College,31,,,missing
+483,hotel,Hotel Saratha,Popular hotel,31,,,missing
+484,hotel,Hotel Grand Park,Popular hotel,31,,,missing
+485,hotel,Hotel Sree Sakthi,Popular hotel,31,,,missing
+486,marriage_hall,Sri Kalyana Mahal,Marriage hall,31,,,missing
+487,marriage_hall,Sakthi Mahal,Marriage hall,31,,,missing
+488,marriage_hall,Vetri Vinayagar Mahal,Marriage hall,31,,,missing
+489,tourist_place,Avinashi Temple,Historic Shiva temple,32,11.1085,77.3411,approx_unverified
+490,tourist_place,Tiruppur Textile Industry,Major knitwear hub,32,11.1085,77.3411,approx_unverified
+491,tourist_place,Udumalaipettai,Industrial town,32,11.1085,77.3411,approx_unverified
+492,tourist_place,Amaravathi Dam,Dam and scenic spot,32,11.1085,77.3411,approx_unverified
+493,college,"Government Arts College, Tiruppur",Arts and science college,32,,,missing
+494,college,"Kongu Engineering College, Perundurai",Engineering college,32,,,missing
+495,hotel,Hotel Saratha,Popular hotel,32,,,missing
+496,hotel,Hotel Grand Park,Popular hotel,32,,,missing
+497,hotel,Hotel Sree Sakthi,Popular hotel,32,,,missing
+498,marriage_hall,Sri Kalyana Mahal,Marriage hall,32,,,missing
+499,marriage_hall,Sakthi Mahal,Marriage hall,32,,,missing
+500,marriage_hall,Vetri Vinayagar Mahal,Marriage hall,32,,,missing
+501,tourist_place,Pulicat Lake,Second largest brackish water lake in India,33,13.4333,80.1667,approx_unverified
+502,tourist_place,Thiruttani Murugan Temple,One of the Arupadai Veedu temples,33,13.1333,79.6333,approx_unverified
+503,tourist_place,Arakkonam,Railway junction town,33,13.0833,79.6667,approx_unverified
+504,tourist_place,Ponneri,Historic town,33,13.3333,80.2,approx_unverified
+505,college,"Government Arts College, Tiruvallur",Arts and science college,33,,,missing
+506,hotel,Hotel Saratha,Popular hotel,33,,,missing
+507,hotel,Hotel Grand Park,Popular hotel,33,,,missing
+508,hotel,Hotel Sree Sakthi,Popular hotel,33,,,missing
+509,marriage_hall,Sri Kalyana Mahal,Marriage hall,33,,,missing
+510,marriage_hall,Sakthi Mahal,Marriage hall,33,,,missing
+511,marriage_hall,Vetri Vinayagar Mahal,Marriage hall,33,,,missing
+512,tourist_place,Arunachaleswarar Temple,Major Shiva temple,34,12.2253,79.0685,approx_unverified
+513,tourist_place,Arunachala Hill,Sacred hill,34,12.2253,79.0685,approx_unverified
+514,tourist_place,Girivalam Path,14 km pilgrimage circuit,34,12.2253,79.0685,approx_unverified
+515,tourist_place,Sathanur Dam,Dam and park,34,12.2253,79.0685,approx_unverified
+516,tourist_place,Ramana Ashram,Spiritual centre,34,12.2253,79.0685,approx_unverified
+517,college,"Government Arts College, Tiruvannamalai",Arts and science college,34,,,missing
+518,college,Arignar Anna Government Arts College,College,34,,,missing
+519,hotel,Hotel Saratha,Popular hotel,34,,,missing
+520,hotel,Hotel Grand Park,Popular hotel,34,,,missing
+521,hotel,Hotel Sree Sakthi,Popular hotel,34,,,missing
+522,marriage_hall,Sri Arunachala Mahal,Marriage hall,34,,,missing
+523,marriage_hall,Sakthi Mahal,Marriage hall,34,,,missing
+524,marriage_hall,Kalyana Sundaram Mahal,Marriage hall,34,,,missing
+525,tourist_place,Thyagaraja Temple,Major temple and car festival,35,10.8733,79.6361,approx_unverified
+526,tourist_place,Thiruvarur Car Festival,Famous festival,35,10.8733,79.6361,approx_unverified
+527,tourist_place,Mannargudi Rajagopalaswamy Temple,Major Vaishnavite temple,35,10.8733,79.6361,approx_unverified
+528,tourist_place,Kodikkarai,Wildlife sanctuary,35,10.3,79.8667,approx_unverified
+529,tourist_place,Vedaranyam,Coastal town,35,10.8733,79.6361,approx_unverified
+530,college,"Government Arts College, Tiruvarur",Arts and science college,35,,,missing
+531,college,Tiruvarur Medical College,Medical college,35,,,missing
+532,hotel,Hotel Saratha,Popular hotel,35,,,missing
+533,hotel,Hotel Grand Park,Popular hotel,35,,,missing
+534,hotel,Hotel Sree Sakthi,Popular hotel,35,,,missing
+535,marriage_hall,Sri Thyagaraja Mahal,Marriage hall,35,,,missing
+536,marriage_hall,Sakthi Mahal,Marriage hall,35,,,missing
+537,marriage_hall,Kalyana Sundaram Mahal,Marriage hall,35,,,missing
+538,tourist_place,Vellore Fort,Historic fort,36,12.7134,79.15,approx_unverified
+539,tourist_place,Sripuram Golden Temple,Popular spiritual destination,36,12.7292,79.3347,approx_unverified
+540,tourist_place,VIT Campus,University campus,36,12.9698,79.1559,approx_unverified
+541,college,VIT Vellore,Engineering university,36,,,missing
+542,college,"Christian Medical College, Vellore",Premier medical college,36,12.924,79.135,approx_unverified
+543,college,Thiruvalluvar University,University,36,,,missing
+544,college,"Government Arts College, Vellore",Arts and science college,36,,,missing
+545,hotel,Radisson Blu Vellore,Premium hotel,36,,,missing
+546,hotel,Grand Palace Hotel,Popular hotel,36,,,missing
+547,hotel,Hotel Sree Sakthi,Popular hotel,36,,,missing
+548,hotel,Hotel Saratha,Popular hotel,36,,,missing
+549,marriage_hall,Sri Kalyana Mahal,Marriage hall,36,,,missing
+550,marriage_hall,Sakthi Mahal,Marriage hall,36,,,missing
+551,marriage_hall,Vetri Vinayagar Mahal,Marriage hall,36,,,missing
+552,tourist_place,Gingee Fort,Historic hill fort,37,12.25,79.4167,approx_unverified
+553,tourist_place,Thiruvakkarai Fossil Park,National fossil wood park,37,12.0167,79.7333,approx_unverified
+554,tourist_place,Mailam Murugan Temple,Hill temple,37,12.0333,79.7167,approx_unverified
+555,tourist_place,Melmalayanur,Temple town,37,12.3333,79.55,approx_unverified
+556,college,"Government Arts College, Viluppuram",Arts and science college,37,,,missing
+557,college,Viluppuram Engineering College,Engineering college,37,,,missing
+558,hotel,Hotel Saratha,Popular hotel,37,,,missing
+559,hotel,Hotel Grand Park,Popular hotel,37,,,missing
+560,hotel,Hotel Sree Sakthi,Popular hotel,37,,,missing
+561,marriage_hall,Sri Kalyana Mahal,Marriage hall,37,,,missing
+562,marriage_hall,Sakthi Mahal,Marriage hall,37,,,missing
+563,marriage_hall,Vetri Vinayagar Mahal,Marriage hall,37,,,missing
+564,tourist_place,Sivakasi Fireworks Industry,Famous fireworks and printing hub,38,9.45,77.8,approx_unverified
+565,tourist_place,Srivilliputhur Andal Temple,Major temple and heritage town,38,9.5122,77.6256,approx_unverified
+566,tourist_place,Srivilliputhur Sanctuary,Wildlife sanctuary,38,9.5122,77.6256,approx_unverified
+567,tourist_place,Rajapalayam,Industrial town,38,9.45,77.55,approx_unverified
+568,tourist_place,Aruppukottai,Commercial town,38,9.5167,78.1,approx_unverified
+569,college,"V.H.N.S.N. College, Virudhunagar",Arts and science college,38,,,missing
+570,college,V.P. Muthaiah Pillai Meenakshi Ammal College,College,38,,,missing
+571,college,"Government Arts College, Sivakasi",College,38,9.45,77.8,approx_unverified
+572,hotel,Hotel Saratha,Popular hotel,38,,,missing
+573,hotel,Hotel Grand Park,Popular hotel,38,,,missing
+574,hotel,Hotel Sree Sakthi,Popular hotel,38,,,missing
+575,marriage_hall,Sri Andal Mahal,Marriage hall,38,,,missing
+576,marriage_hall,Sakthi Mahal,Marriage hall,38,,,missing
+577,marriage_hall,Kalyana Sundaram Mahal,Marriage hall,38,,,missing
+578,tourist_place,Elakurichi Adaikala Matha Church,Popular church,1,11.1,79.3,approx_unverified
+579,college,"Government Arts College, Ariyalur",Arts and science college,1,,,missing
+580,college,"Periyar E.V.R. College, Ariyalur",Arts and science college,1,,,missing
+581,college,"Dhanalakshmi Srinivasan College, Perambalur",Nearby college,1,,,missing
+582,hotel,Hotel Saratha,Popular hotel,1,,,missing
+583,hotel,Hotel Annai,Popular hotel,1,,,missing
+584,hotel,Hotel Sree Sakthi,Popular hotel,1,,,missing
+585,marriage_hall,Sri Kalyana Sundareswarar Thirumana Mahal,Marriage hall,1,,,missing
+586,marriage_hall,Vetri Vinayagar Mahal,Marriage hall,1,,,missing
+587,marriage_hall,Sakthi Mahal,Marriage hall,1,,,missing
+588,tourist_place,Mahabalipuram Shore Temple,UNESCO Pallava heritage site,2,12.6208,80.1946,approx_unverified
+589,tourist_place,Five Rathas,Rock-cut monuments,2,12.6156,80.1935,approx_unverified
+590,tourist_place,Kanchipuram,Temple town and silk sarees,2,12.8342,79.7036,approx_unverified
+591,tourist_place,Thirukazhukundram,Hill temple,2,12.6167,79.9333,approx_unverified
+592,tourist_place,Muttukadu Boat House,Backwater boating,2,12.8026,80.2437,approx_unverified
+593,college,"Madras Christian College, Tambaram",Arts and science college,2,12.91,80.13,approx_unverified
+594,college,VIT Chennai,Engineering university,2,,,missing
+595,college,SRM Institute of Science and Technology,Private university,2,,,missing
+596,college,Hindustan Institute of Technology and Science,Private university,2,,,missing
+597,college,Saveetha University,Private university,2,,,missing
+598,hotel,"Radisson Blu Resort Temple Bay, Mahabalipuram",Beach resort,2,12.6208,80.1946,approx_unverified
+599,hotel,InterContinental Chennai Mahabalipuram,Luxury resort,2,12.6208,80.1946,approx_unverified
+600,hotel,"Quality Inn GRT, Mahabalipuram",Mid-range hotel,2,12.6208,80.1946,approx_unverified
+601,hotel,"Hotel Southern Star, Chengalpattu",Popular hotel,2,,,missing
+602,marriage_hall,"Mahalakshmi Mahal, Tambaram",Marriage hall,2,,,missing
+603,marriage_hall,"Sri Sakthi Mahal, Chengalpattu",Marriage hall,2,,,missing
+604,marriage_hall,"Arul Jyothi Mahal, Kanchipuram",Marriage hall,2,12.8342,79.7036,approx_unverified
+605,marriage_hall,"Sri Balaji Mahal, Chengalpattu",Marriage hall,2,,,missing
+606,tourist_place,Marina Beach,Second longest urban beach in the world,3,13.05,80.2824,approx_unverified
+607,tourist_place,Fort St. George,Colonial-era fort and museum,3,13.0792,80.2869,approx_unverified
+608,tourist_place,Kapaleeshwarar Temple,Famous Shiva temple at Mylapore,3,13.0335,80.2698,approx_unverified
+609,tourist_place,Santhome Basilica,Historic church,3,13.0187,80.2819,approx_unverified
+610,tourist_place,Valluvar Kottam,Memorial to Thiruvalluvar,3,13.0552,80.256,approx_unverified
+611,tourist_place,Government Museum,Art and archaeology museum,3,13.0694,80.257,approx_unverified
+612,tourist_place,Elliot’s Beach,Popular beach at Besant Nagar,3,13.0827,80.2707,approx_unverified
+613,college,IIT Madras,Premier engineering institute,3,13.0067,80.2457,approx_unverified
+614,college,Anna University,State technical university,3,13.011,80.235,approx_unverified
+615,college,University of Madras,Major university,3,13.0524,80.2589,approx_unverified
+616,college,Loyola College,Arts and science college,3,13.0637,80.2377,approx_unverified
+617,college,Madras Christian College,Arts and science college,3,12.91,80.13,approx_unverified
+618,college,Stella Maris College,Women’s college,3,13.054,80.262,approx_unverified
+619,college,Women’s Christian College,Women’s college,3,,,missing
+620,hotel,Taj Coromandel,Luxury hotel,3,,,missing
+621,hotel,ITC Grand Chola,Luxury hotel,3,,,missing
+622,hotel,The Leela Palace Chennai,Luxury hotel,3,,,missing
+623,hotel,Radisson Blu GRT,Premium hotel,3,,,missing
+624,hotel,Hyatt Regency,Premium hotel,3,,,missing
+625,hotel,The Raintree,Boutique hotel,3,,,missing
+626,marriage_hall,Rani Meyyammai Hall,Popular wedding venue,3,,,missing
+627,marriage_hall,Kamarajar Arangam,Auditorium and event venue,3,,,missing
+628,marriage_hall,MGR Janaki College Auditorium,Event venue,3,,,missing
+629,marriage_hall,"Sri Kalyana Mahal, T. Nagar",Marriage hall,3,,,missing
+630,marriage_hall,"Devi Mahal, Ashok Nagar",Marriage hall,3,,,missing
